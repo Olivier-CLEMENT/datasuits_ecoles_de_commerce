@@ -1,0 +1,346 @@
+﻿session,cod_uai,nom_etablissement,nombre_formations,voe_tot
+2023,0011402U,EGC de l'Ain Bourg-en-Bresse,1,66
+2023,0060656F,SKEMA Business School - Campus de Sophia Antipolis,2,5964
+2023,0061643D,IDRAC Business School - Campus de Nice,1,402
+2023,0061715G,IPAG Business School - Campus de Nice,4,9937
+2023,0061770S,EDHEC Nice,2,6136
+2023,0081153K,South Champagne Business School - Campus de Charleville-Mézières,1,73
+2023,0101059X,South Champagne Business School Troyes (YSchools),2,2534
+2023,0101117K,Yschools - École Supérieure de Tourisme de Troyes,1,106
+2023,0121367W,EGC Rodez,1,103
+2023,0130239P,KEDGE BUSINESS SCHOOL - Site de Marseille,2,5827
+2023,0134164F,ESSCA School of Management - Aix-Marseille,2,4544
+2023,0142124H,Ecole de management de Normandie - Campus de Caen,1,4945
+2023,0171427J,EXCELIA,5,7793
+2023,0190805X,EGC de Brive,1,75
+2023,0210099U,BSB,1,518
+2023,0261251U,EGC de Valence,1,44
+2023,0290127F,Brest Business School,2,92
+2023,0300112E,EGC Nîmes,1,108
+2023,0310156B,Toulouse Business School,1,1583
+2023,0312269Y,ICD International Business School - Campus de Toulouse,1,192
+2023,0312839T,Bachelor IDRAC Business School - Campus de TOULOUSE,1,561
+2023,0332818J,INSEEC Bordeaux,2,1039
+2023,0333201A,IDRAC Business School - Campus de Bordeaux,1,434
+2023,0333326L,KEDGE BUSINESS SCHOOL - Site de Talence,2,6829
+2023,0333363B,ESSCA School of Management - Bordeaux,2,5310
+2023,0333479C,EFREI Bordeaux,3,1076
+2023,0340137P,Montpellier Business School,1,947
+2023,0341267T,IDRAC Business School - Campus de MONTPELLIER,1,525
+2023,0352305R,RENNES SCHOOL OF BUSINESS,1,1243
+2023,0371790V,EXCELIA - Campus de Tours,3,663
+2023,0380272Z,EGC Nord-Isère,1,28
+2023,0382778N,Grenoble Ecole de Management,1,246
+2023,0383384X,Bachelor IDRAC Business School - Campus de GRENOBLE,1,255
+2023,0440112H,Audencia,4,1963
+2023,0451493D,EXCELIA - Campus d'Orléans,1,293
+2023,0451779P,Institut Supérieur de Commerce Paris - Campus d'Orléans,1,290
+2023,0470974D,SUD MANAGEMENT,1,44
+2023,0490076S,ESSCA School of Management - Angers,2,5123
+2023,0501840D,EGC Normandie,1,60
+2023,0510088U,NEOMA Business School - Campus de Reims,4,16940
+2023,0521125R,South Champagne Business School - Campus de Chaumont,1,38
+2023,0542455A,ICN BUSINESS SCHOOL,2,644
+2023,0573789J,Y SCHOOLS - EST - École Supérieure de Tourisme de Metz,1,93
+2023,0590346F,SKEMA Business School - Campus de Lille,3,7713
+2023,0590350K,EDHEC Lille,3,7802
+2023,0593202K,IESEG School of Management - Lille,2,5793
+2023,0595831T,Institut Supérieur de Commerce International de Dunkerque Côte d'Opale (ISCID-CO) - site de Dunkerque,1,560
+2023,0596163D,EGC de Lille,1,180
+2023,0601223D,UTC Université de Technologie de Compiègne,1,277
+2023,0630109B,ESC Clermont Business School,2,593
+2023,0640096G,Eklore-ed  School of Management,1,253
+2023,0641848L,KEDGE BUSINESS SCHOOL - Site de Bayonne,1,892
+2023,0650948C,EGC Tarbes-Pyrénées,1,82
+2023,0673015N,Ecole management Strasbourg,1,962
+2023,0673172J,ESSCA School of Management - Strasbourg,2,3645
+2023,0690197P,ECOLE DE MANAGEMENT DE LYON,1,6327
+2023,0691503J,ESDES LYON BUSINESS SCHOOL,5,8207
+2023,0693177D,"3A, l-Ecole de management responsable et solidaire",1,145
+2023,0693180G,IDRAC Business School - Campus de Lyon,2,855
+2023,0693448Y,INSEEC Lyon,2,1167
+2023,0694051D,ESCE Lyon,3,10141
+2023,0694280C,ESSCA School of Management - Lyon,2,5726
+2023,0694373D,BSB,1,570
+2023,0711648F,EGC de Chalon-sur-Saône,1,39
+2023,0721513D,EGC Le Mans,1,73
+2023,0741787R,UCLy Alpes-Europe,2,292
+2023,0750252S,Institut Supérieur de Commerce Paris - Campus Paris,1,742
+2023,0752304X,ISTEC - Ecole Supérieure de Commerce et de Marketing,2,1894
+2023,0752792C,IPAG Business School - Campus de Paris,7,15570
+2023,0753111Z,PSB Paris School of Business,4,11984
+2023,0753147N,ICD International Business School - Campus de Paris,3,686
+2023,0753547Y,ESCP Business School,1,1710
+2023,0753620C,ISG Paris,5,3255
+2023,0753636V,European Business School Paris,2,9212
+2023,0754493B,ISIT - Institut de Management et de Communication Interculturels,3,729
+2023,0754566F,Institut Francais de la Mode (IFM),1,359
+2023,0755839P,Kedge Business School - Campus de Paris,1,1288
+2023,0755956S,NEOMA Business School - Campus de Paris,3,16080
+2023,0755964A,EGC SUP de V - Paris,1,104
+2023,0756371T,Toulouse Business School - Campus de Paris,1,935
+2023,0760167U,NEOMA Business School - Campus de Rouen,3,4604
+2023,0760168V,EM Normandie,1,495
+2023,0783672T,EGC Sup de V - Saint-Germain-en-Laye,1,88
+2023,0800080C,ESC Amiens - Bachelor Gestion et Marketing,1,207
+2023,0820822Y,EGC Montauban,1,101
+2023,0831448Y,KEDGE BUSINESS SCHOOL - Site de Toulon,1,766
+2023,0840985P,KEDGE BUSINESS SCHOOL - Site d'Avignon,1,718
+2023,0851689Z,AUDENCIA BUSINESS SCHOOL - LA ROCHE SUR YON,1,534
+2023,0891309P,EGC Sens,1,36
+2023,0900362E,ESTA - École Supérieure des Technologies et des Affaires,1,139
+2023,0912255G,Institut Mines-Télécom Business School,1,320
+2023,0922007G,EDC Paris BS,7,19510
+2023,0922369A,EMLV - École de Management Léonard De Vinci,3,12154
+2023,0922593U,ESSCA School of Management - Paris,2,6261
+2023,0922663V,IESEG School of Management - Paris La Défense,2,6193
+2023,0922846U,ICN Business School,1,625
+2023,0922918X,IDRAC Business School - Campus de PARIS,1,413
+2023,0922973G,Ecole de management de Normandie - Campus de Paris Clichy,2,7370
+2023,0923009W,ESCE Courbevoie,3,12909
+2023,0923011Y,INSEEC Paris,1,349
+2023,0932857A,AUDENCIA - SAINT-OUEN,2,1245
+2023,0941934S,EFREI Paris,5,2595
+2023,0942524H,EXCELIA Campus Cachan,1,3506
+2023,0951214D,Ecole Supérieure des Sciences Economiques et Commerciales de Cergy,2,668
+2023,0951266K,ESSEC Business School,2,14248
+2023,1320020E,Ecole de management de Normandie - Campus d'Oxford,1,4022
+2023,1340044V,Toulouse Business School - Campus de Barcelone,1,666
+2023,1360003P,Ecole de management de Nomandie - Campus de Dublin,1,3281
+2023,2260003A,ESSEC Business School - Campus de Singapour,1,3489
+2023,3500067W,ESSEC Campus de Rabat,1,2615
+2023,3500068X,Toulouse Business School - Campus de Casablanca,1,301
+2023,7200709H,KEDGE BUSINESS SCHOOL - Site de Bastia,1,451
+2023,9720719Z,EGC Martinique,1,105
+2023,9730279R,EGC Guyane,1,55
+2023,9741101D,EGC de la Réunion,1,137
+2024,0011402U,EGC de l'Ain Bourg-en-Bresse,1,50
+2024,0060656F,SKEMA Business School - Campus de Sophia Antipolis,2,6718
+2024,0061643D,IDRAC Business School - Campus de Nice,1,421
+2024,0061715G,IPAG Business School - Campus de Nice,4,10722
+2024,0061770S,EDHEC Nice,3,8610
+2024,0081153K,South Champagne Business School - Campus de Charleville-Mézières,1,66
+2024,0101059X,South Champagne Business School Troyes (YSchools),2,2844
+2024,0101117K,Yschools - École Supérieure de Tourisme de Troyes,1,121
+2024,0121367W,EGC Rodez,1,113
+2024,0130239P,KEDGE BUSINESS SCHOOL - Site de Marseille,2,5904
+2024,0134164F,ESSCA School of Management - Aix-Marseille,2,4555
+2024,0142124H,Ecole de management de Normandie - Campus de Caen,1,5217
+2024,0171427J,EXCELIA,5,8335
+2024,0190805X,EGC de Brive,1,48
+2024,0210099U,BSB,1,523
+2024,0261251U,EGC de Valence,1,52
+2024,0290127F,Brest Business School,1,50
+2024,0300112E,EGC Nîmes,1,100
+2024,0310156B,Toulouse Business School,1,1580
+2024,0312269Y,ICD International Business School - Campus de Toulouse,1,3108
+2024,0312839T,Bachelor IDRAC Business School - Campus de TOULOUSE,1,520
+2024,0332818J,INSEEC Bordeaux,3,1123
+2024,0333201A,IDRAC Business School - Campus de Bordeaux,2,407
+2024,0333326L,KEDGE BUSINESS SCHOOL - Site de Talence,2,6733
+2024,0333363B,ESSCA School of Management - Bordeaux,2,5137
+2024,0333479C,EFREI Bordeaux,3,834
+2024,0340137P,Montpellier Business School,1,1030
+2024,0341267T,IDRAC Business School - Campus de MONTPELLIER,1,434
+2024,0352305R,RENNES SCHOOL OF BUSINESS,1,1037
+2024,0371790V,EXCELIA - Campus de Tours,3,503
+2024,0380272Z,EGC Business School de Villefontaine,1,51
+2024,0382778N,Grenoble Ecole de Management,2,4338
+2024,0383384X,Bachelor IDRAC Business School - Campus de GRENOBLE,1,223
+2024,0440112H,Audencia,4,2193
+2024,0451493D,EXCELIA - Campus d'Orléans,1,200
+2024,0451779P,Institut Supérieur de Commerce Paris - Campus d'Orléans,1,338
+2024,0470974D,SUD MANAGEMENT,1,40
+2024,0490076S,ESSCA School of Management - Angers,2,5040
+2024,0501840D,EGC Normandie,1,75
+2024,0510088U,NEOMA Business School - Campus de Reims,5,21582
+2024,0521125R,South Champagne Business School - Campus de Chaumont,1,59
+2024,0542455A,ICN BUSINESS SCHOOL,2,541
+2024,0573789J,Y SCHOOLS - EST - École Supérieure de Tourisme de Metz,1,122
+2024,0590346F,SKEMA Business School - Campus de Lille,4,8276
+2024,0590350K,EDHEC Lille,3,7975
+2024,0593202K,IESEG School of Management - Lille,2,6121
+2024,0595831T,Institut Supérieur de Commerce International de Dunkerque Côte d'Opale (ISCID-CO) - site de Dunkerque,1,302
+2024,0596163D,EGC de Lille,1,234
+2024,0601223D,UTC Université de Technologie de Compiègne,1,1084
+2024,0630109B,ESC Clermont Business School,2,688
+2024,0640096G,Eklore-ed,1,186
+2024,0641848L,KEDGE BUSINESS SCHOOL - Site de Bayonne,1,786
+2024,0650948C,EGC Tarbes-Pyrénées,1,70
+2024,0673015N,Ecole management Strasbourg,1,848
+2024,0673172J,ESSCA School of Management - Strasbourg,2,3570
+2024,0690197P,ECOLE DE MANAGEMENT DE LYON,2,10011
+2024,0691503J,ESDES LYON BUSINESS SCHOOL,5,8847
+2024,0693177D,"3A, l’Ecole de management responsable et solidaire",1,89
+2024,0693180G,IDRAC Business School - Campus de Lyon,3,782
+2024,0693448Y,INSEEC Lyon,3,1224
+2024,0694051D,ESCE Lyon,3,11277
+2024,0694280C,ESSCA School of Management - Lyon,2,5407
+2024,0694373D,BSB,1,712
+2024,0711648F,EGC de Chalon-sur-Saône,1,53
+2024,0721513D,EGC Le Mans,1,68
+2024,0741787R,UCLy Alpes-Europe,2,384
+2024,0750252S,Institut Supérieur de Commerce de Paris,1,897
+2024,0752304X,ISTEC - Ecole Supérieure de Commerce et de Marketing,2,2788
+2024,0752792C,IPAG Business School - Campus de Paris,6,11991
+2024,0753111Z,PSB Paris School of Business,5,16365
+2024,0753147N,ICD International Business School - Campus de Paris,3,4874
+2024,0753547Y,ESCP Business School,1,1891
+2024,0753620C,ISG Paris,6,3717
+2024,0753636V,European Business School Paris,2,9775
+2024,0754493B,ISIT - Institut de Management et de Communication Interculturels,3,590
+2024,0754566F,Institut Francais de la Mode (IFM),1,366
+2024,0755839P,Kedge Business School - Campus de Paris,2,8649
+2024,0755956S,NEOMA Business School - Campus de Paris,2,12827
+2024,0755964A,EGC SUP de V - Paris,1,126
+2024,0756371T,Toulouse Business School - Campus de Paris,1,1264
+2024,0760167U,NEOMA Business School - Campus de Rouen,4,8160
+2024,0760168V,EM Normandie,1,511
+2024,0783672T,EGC Sup de V - Saint-Germain-en-Laye,1,88
+2024,0800080C,ESC Amiens - Bachelor Gestion et Marketing,1,203
+2024,0820822Y,EGC Montauban,1,113
+2024,0831448Y,KEDGE BUSINESS SCHOOL - Site de Toulon,1,679
+2024,0840985P,KEDGE BUSINESS SCHOOL - Site d'Avignon,1,628
+2024,0851689Z,AUDENCIA BUSINESS SCHOOL - LA ROCHE SUR YON,1,550
+2024,0891309P,EGC Sens,1,20
+2024,0900362E,ESTA - École Supérieure des Technologies et des Affaires,1,92
+2024,0912255G,Institut Mines-Télécom Business School,1,334
+2024,0922007G,EDC Paris BS,6,17798
+2024,0922369A,EMLV - École de Management Léonard De Vinci,4,12822
+2024,0922593U,ESSCA School of Management - Paris,2,6325
+2024,0922663V,IESEG School of Management - Paris La Défense,2,6706
+2024,0922846U,ICN Business School,1,532
+2024,0922918X,IDRAC Business School - Campus de PARIS,1,378
+2024,0922973G,Ecole de management de Normandie - Campus de Paris Clichy,2,7620
+2024,0923009W,ESCE Courbevoie,4,17353
+2024,0923011Y,INSEEC Paris,3,1130
+2024,0932857A,AUDENCIA - SAINT-OUEN,2,1598
+2024,0941934S,EFREI Paris,5,1789
+2024,0942524H,EXCELIA Campus Cachan,1,3962
+2024,0951214D,Ecole Supérieure des Sciences Economiques et Commerciales de Cergy,2,600
+2024,0951266K,ESSEC Business School,2,15188
+2024,1320020E,Ecole de management de Normandie - Campus d'Oxford,1,4329
+2024,1340044V,Toulouse Business School - Campus de Barcelone,1,794
+2024,1360003P,Ecole de management de Normandie - Campus de Dublin,1,3600
+2024,2260003A,ESSEC Business School - Campus de Singapour,1,3940
+2024,3500067W,ESSEC Campus de Rabat,2,6107
+2024,3500068X,Toulouse Business School - Campus de Casablanca,1,371
+2024,7200709H,KEDGE BUSINESS SCHOOL - Site de Bastia,1,420
+2024,9720719Z,EGC Martinique,1,83
+2024,9730279R,EGC Guyane,1,60
+2024,9741101D,EGC de la Réunion,1,136
+2025,0011402U,EGC de l'Ain Bourg-en-Bresse,1,43
+2025,0060656F,SKEMA Business School - Campus de Sophia Antipolis,2,6813
+2025,0061643D,IDRAC Business School - Campus de Nice,1,335
+2025,0061715G,IPAG Business School - Campus de Nice,5,10449
+2025,0061770S,EDHEC Nice,3,9307
+2025,0081153K,SCBS - South Champagne Business School - Charleville-Mézières (Y SCHOOLS),1,54
+2025,0101059X,SCBS - South Champagne Business School - Troyes (Y SCHOOLS),2,2785
+2025,0101117K,École Supérieure de Tourisme - Troyes (Y SCHOOLS),1,86
+2025,0121367W,EGC Rodez,1,78
+2025,0130239P,KEDGE BUSINESS SCHOOL - Site de Marseille,2,6083
+2025,0134164F,ESSCA School of Management - Aix-Marseille,2,4539
+2025,0142124H,Ecole de management de Normandie - Campus de Caen,2,8527
+2025,0171427J,EXCELIA,4,4662
+2025,0190805X,EGC de Brive,1,31
+2025,0210099U,BSB Dijon,1,437
+2025,0261251U,EGC de Valence,1,34
+2025,0290127F,Brest Business School,1,40
+2025,0300112E,EGC Nîmes,1,52
+2025,0310156B,TBS Education - Toulouse Business School,1,1665
+2025,0312269Y,ICD International Business School - Campus de Toulouse,3,289
+2025,0312839T,Bachelor IDRAC Business School - Campus de TOULOUSE,1,372
+2025,0332818J,INSEEC Bordeaux,2,631
+2025,0333201A,IDRAC Business School - Campus de Bordeaux,1,268
+2025,0333326L,KEDGE BUSINESS SCHOOL - Site de Talence,2,6474
+2025,0333363B,ESSCA School of Management - Bordeaux,2,4902
+2025,0333479C,EFREI Bordeaux,2,553
+2025,0340137P,MBS,1,821
+2025,0341267T,IDRAC Business School - Campus de MONTPELLIER,2,442
+2025,0352305R,RENNES SCHOOL OF BUSINESS,2,1242
+2025,0371790V,EXCELIA - Campus de Tours,3,629
+2025,0380272Z,EGC Business School de Villefontaine,1,18
+2025,0382778N,Grenoble Ecole de Management,4,7473
+2025,0383384X,Bachelor IDRAC Business School - Campus de GRENOBLE,1,136
+2025,0440112H,Audencia,4,2325
+2025,0451493D,EXCELIA - Campus d'Orléans,1,255
+2025,0451779P,Institut Supérieur de Commerce Paris - Campus d'Orléans,1,276
+2025,0470974D,SUD MANAGEMENT,1,29
+2025,0490076S,ESSCA School of Management,2,4610
+2025,0501840D,EGC Normandie,1,38
+2025,0510088U,NEOMA Business School - Campus de Reims,3,13061
+2025,0521125R,SCBS - South Champagne Business School -  Chaumont (Y SCHOOLS),1,43
+2025,0542455A,ICN BUSINESS SCHOOL,1,440
+2025,0573789J,École Supérieure de Tourisme - Metz (Y SCHOOLS),1,98
+2025,0590346F,SKEMA Business School - Campus de Lille,4,8568
+2025,0590350K,EDHEC Lille,3,8527
+2025,0593202K,IESEG School of Management - Lille,2,5530
+2025,0595831T,Institut Supérieur de Commerce International de Dunkerque Côte d'Opale (ISCID-CO) - site de Dunkerque,1,298
+2025,0596163D,EGC Business School Lille - Formation des écoles de commerce et de management Bac + 3,1,227
+2025,0601223D,UTC Université de Technologie de Compiègne,1,1063
+2025,0630109B,CLERMONT SCHOOL OF BUSINESS (Ex ESC Clermont),2,442
+2025,0640096G,éklore-ed - Campus Pau,1,490
+2025,0641848L,KEDGE BUSINESS SCHOOL - Site de Bayonne,1,840
+2025,0650948C,EGC Tarbes-Pyrénées,1,37
+2025,0673015N,Ecole management Strasbourg,2,5094
+2025,0673172J,ESSCA School of Management - Strasbourg,2,3416
+2025,0690197P,ECOLE DE MANAGEMENT DE LYON,2,9180
+2025,0691503J,ESDES LYON BUSINESS SCHOOL,4,6375
+2025,0693177D,"3A, l’Ecole de management responsable et solidaire",1,77
+2025,0693180G,IDRAC Business School - Campus de Lyon,3,700
+2025,0693448Y,INSEEC Lyon,2,710
+2025,0694051D,ESCE Lyon,4,13928
+2025,0694280C,ESSCA School of Management - Lyon,2,5240
+2025,0694373D,BSB Lyon,2,751
+2025,0711648F,EGC de Chalon-sur-Saône,1,30
+2025,0721513D,EGC Le Mans,1,37
+2025,0741787R,UCLy Alpes-Europe,2,304
+2025,0750252S,Institut Supérieur de Commerce de Paris,2,821
+2025,0752304X,ISTEC - Ecole Supérieure de Commerce et de Marketing,2,2330
+2025,0752792C,IPAG Business School - Campus de Paris,4,10036
+2025,0753111Z,PSB Paris School of Business,5,10734
+2025,0753147N,ICD International Business School - Campus de Paris,4,675
+2025,0753547Y,ESCP Business School,1,1845
+2025,0753620C,ISG Paris,7,3275
+2025,0753636V,European Business School Paris,2,9010
+2025,0754493B,ISIT - Institut de Management et de Communication Interculturels,3,416
+2025,0754566F,Institut Francais de la Mode (IFM),1,363
+2025,0755839P,Kedge Business School - Campus de Paris,2,9056
+2025,0755956S,NEOMA Business School - Campus de Paris,2,12712
+2025,0755964A,EGC SUP de V - Paris,1,163
+2025,0756371T,Toulouse Business School - Campus de Paris,1,1360
+2025,0760167U,NEOMA Business School - Campus de Rouen,4,8106
+2025,0760168V,EM Normandie,1,430
+2025,0783672T,EGC Sup de V - Saint-Germain-en-Laye,1,81
+2025,0800080C,ESC Amiens - Bachelor Gestion et Marketing,1,278
+2025,0820822Y,EGC OCCITANIE,1,74
+2025,0831448Y,KEDGE BUSINESS SCHOOL - Site de Toulon,1,797
+2025,0840985P,KEDGE BUSINESS SCHOOL - Site d'Avignon,1,707
+2025,0851689Z,AUDENCIA BUSINESS SCHOOL - LA ROCHE SUR YON,1,634
+2025,0891309P,EGC Sens,1,31
+2025,0900362E,ESTA - École Supérieure des Technologies et des Affaires,2,238
+2025,0912255G,Institut Mines-Télécom Business School,1,597
+2025,0922007G,EDC Paris Business School,7,20163
+2025,0922369A,EMLV - École de Management Léonard De Vinci,4,11650
+2025,0922593U,ESSCA School of Management - Paris,2,5927
+2025,0922663V,IESEG School of Management - Paris La Défense,2,6086
+2025,0922846U,ICN Business School,2,542
+2025,0922918X,IDRAC Business School - Campus de PARIS,2,339
+2025,0922973G,Ecole de management de Normandie - Campus de Paris Clichy,4,17818
+2025,0923009W,ESCE Courbevoie,6,20750
+2025,0923011Y,INSEEC Paris,2,725
+2025,0932857A,AUDENCIA - SAINT-OUEN,3,2044
+2025,0941934S,EFREI Paris,5,1319
+2025,0942524H,EXCELIA Campus Cachan,3,5270
+2025,0951214D,Ecole Supérieure des Sciences Economiques et Commerciales de Cergy,2,672
+2025,0951266K,ESSEC Business School,2,15120
+2025,1320020E,Ecole de management de Normandie - Campus d'Oxford,1,4037
+2025,1340044V,Toulouse Business School - Campus de Barcelone,1,890
+2025,1360003P,Ecole de management de Normandie - Campus de Dublin,1,3388
+2025,2260003A,ESSEC Business School - Campus de Singapour,1,3957
+2025,3500067W,ESSEC Campus de Rabat,2,6554
+2025,3500068X,Toulouse Business School - Campus de Casablanca,1,509
+2025,7200709H,KEDGE BUSINESS SCHOOL - Site de Bastia,1,426
+2025,9720719Z,EGC Martinique,1,84
+2025,9730279R,EGC Guyane,1,47
+2025,9741101D,EGC de la Réunion,1,143
