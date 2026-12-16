@@ -1,60 +1,186 @@
-<!--
-  MODÈLE DE README — Pipeline Data, séquence 1, chapitre 5
-  Les blocs comme celui-ci sont des consignes : GitHub ne les affiche pas.
-  Remplace chaque [crochet] par ton texte, puis supprime les crochets.
-  Repères Markdown : une ligne qui commence par # est un titre ; une ligne qui commence par - est une puce.
--->
+# Analyse des candidatures dans les écoles de commerce post-bac
 
-# Enseignement supérieur - évolution du choix d'une école de commerce
-
-<!-- Une phrase qui dit ce que fait ton projet. Exemple : « Prévoir la production de 6 boulangeries selon la météo pour réduire les invendus. » -->
-Évolution des candidatures dans les écoles de commerce post-bac : recul global ou polarisation du marché ?
+**Recul global ou polarisation du marché ?**
 
 ## 1. Le problème
 
-<!-- Reprends ta fiche projet : le contexte en 2 ou 3 phrases, la question centrale, l'utilisateur. -->
-- **Contexte** : Le marché des écoles de commerce post-bac est confronté à une évolution des comportements des candidats, dans un contexte de concurrence accrue entre établissements et de multiplication des formations proposées sur Parcoursup.
-La question est de savoir si un éventuel recul des candidatures traduit une désaffection générale pour ces formations ou s'il masque une polarisation du marché, avec des établissements qui continuent à attirer de nombreux candidats tandis que d'autres perdent progressivement en attractivité
+### Contexte
 
-- **Question centrale** : Comment analyser l'évolution des candidatures dans les écoles de commerce post-bac pour déterminer si le recul est global ou s'il traduit une polarisation croissante entre établissements attractifs et établissements en difficulté ?
-- **Utilisateur** : Le décideur : un directeur du développement ou de la stratégie d'un groupe d'écoles de commerce, ou un responsable d'un organisme de conseil spécialisé dans l'enseignement supérieur.
-Sa décision : il souhaite comprendre le positionnement concurrentiel des écoles afin de :
-•	Identifier les établissements qui gagnent ou perdent en attractivité.
-•	Repérer les écoles dont la situation se dégrade.
-•	Adapter la stratégie de recrutement, de communication et de développement des établissements.
+Le marché des écoles de commerce post-bac connaît une évolution des comportements des candidats, dans un contexte de concurrence accrue entre établissements et de multiplication des formations proposées sur Parcoursup.
 
+L'objectif de ce projet est de déterminer si l'évolution des candidatures traduit un recul global de l'attractivité de ces formations ou si elle masque une polarisation croissante entre établissements attractifs et établissements en difficulté.
+
+### Question centrale
+
+Comment analyser l'évolution des candidatures dans les écoles de commerce post-bac pour déterminer si le recul est global ou s'il traduit une polarisation croissante entre établissements attractifs et établissements en difficulté ?
+
+### Utilisateur et décision
+
+Le décideur ciblé est un directeur du développement ou de la stratégie d'un groupe d'écoles de commerce, ou un responsable d'un organisme de conseil spécialisé dans l'enseignement supérieur.
+
+Les analyses doivent lui permettre de :
+- Identifier les établissements qui gagnent ou perdent en attractivité.
+- Repérer les écoles dont la situation se dégrade.
+- Comprendre la répartition des candidatures entre les établissements.
+- Adapter les stratégies de recrutement, de communication et de développement.
 
 ## 2. Les données
 
-<!-- Une ligne par source envisagée, comme dans ta fiche projet. -->
-| Source | Type | Ce qu'elle apporte |
-| --- | --- | --- |
-| Parcoursup – Ministère de l'Enseignement supérieur | Bases de données statistiques en Open Data, accessibles en consultation, téléchargement et via API | Données par formation et établissement : effectifs de candidats, capacités d'accueil, propositions d'admission et admissions. Source principale pour mesurer l'évolution de la demande et calculer les trois KPI. Parcoursup 2025 – données ouvertes | 
-| Cartographie des formations Parcoursup – Ministère de l'Enseignement supérieur | Base de données en Open Data, accessible en téléchargement et via API | Permet d'identifier les établissements et les formations, leurs caractéristiques, leur localisation et leur statut. Sert à sélectionner les écoles de commerce post-bac et à constituer le panel étudié. Cartographie des formations Parcoursup |
-| CEFDG – Commission d'évaluation des formations et diplômes de gestion | Référentiel institutionnel | Source complémentaire permettant de vérifier les formations et établissements de management évalués, ainsi que certaines reconnaissances officielles. Contribue à qualifier le panel d'établissements étudiés. Accueil - CEFDG - Commission d'évaluation des formations et diplômes de gestion. Lien indicatif ci-dessous pour d’autres informations. Bilans académiques Parcoursup 2025 |
+L'étude repose sur les données ouvertes de Parcoursup pour les sessions 2023, 2024 et 2025.
 
-## 3. L'organisation du dépôt
+| Source | Type | Contribution au projet |
+|---|---|---|
+| Parcoursup – Ministère de l'Enseignement supérieur | Open Data | Données statistiques par formation et établissement permettant de mesurer les volumes de candidatures et leur évolution. |
+| Cartographie des formations Parcoursup | Open Data | Identification des établissements et des formations, caractéristiques et codes UAI. Permet de sélectionner les écoles de commerce et de constituer le panel. |
 
-<!-- Laisse cette liste telle quelle : elle décrit les dossiers créés au chapitre 3. -->
-- `data/raw/` : les données brutes, telles que reçues, jamais modifiées
-- `data/processed/` : les données nettoyées, prêtes pour l'analyse
-- `notebooks/` : les notebooks Jupyter d'exploration et d'analyse
-- `scripts/` : les scripts Python du projet
-- `sql/` : les requêtes SQL
-- `api/` : l'API du projet
-- `dashboard/` : le rapport Power BI et ses captures d'écran
-- `docs/` : la fiche projet et les documents du projet
+**Périmètre de l'étude :**
+- Trois sessions : 2023, 2024 et 2025.
+- Un panel constant de 115 établissements identifiés par leur code UAI.
+- Une comparaison réalisée à périmètre constant afin de rendre les évolutions comparables d'une année à l'autre.
 
-## 4. L'avancement
+## 3. Organisation du dépôt
 
-<!-- Les étapes de ton projet. La première est faite. Tu cocheras les suivantes une fois le module terminé, quand tu appliqueras chaque méthode à ton projet : remplace alors [ ] par [x]. -->
-- [x] Sujet choisi, dossiers créés, dépôt publié
-- [ ] Collecte des données
-- [ ] Requêtes SQL
-- [ ] Nettoyage et dataset final
-- [ ] Stockage en base
-- [ ] API
-- [ ] Analyse et tableau de bord
+Le projet est organisé de la manière suivante :
+
+- `data/raw/` : données brutes récupérées auprès des sources, conservées sans modification.
+- `data/processed/` : données nettoyées et préparées pour l'analyse.
+- `data/aggregated/` : données agrégées et fichiers contenant les trois KPI.
+- `notebooks/` : notebooks Jupyter de collecte, préparation, agrégation, stockage et analyse.
+- `scripts/` : scripts Python permettant notamment l'automatisation du pipeline.
+- `sql/` : requêtes SQL et contrôles de la base.
+- `api/` : code source et documentation de l'API FastAPI.
+- `dashboard/` : rapport Power BI et captures d'écran.
+- `docs/` : fiche projet et documents associés.
+
+## 4. Réalisation du projet selon les 7 étapes DataSuits
+
+### Étape 1 – Sources
+
+Identification des sources de données ouvertes :
+- Données Parcoursup 2023, 2024 et 2025.
+- Cartographie des formations Parcoursup.
+
+### Étape 2 – Collecte
+
+Développement de scripts Python permettant de récupérer automatiquement les données depuis les sources identifiées et de conserver les fichiers bruts.
+
+### Étape 3 – Nettoyage
+
+Préparation et fiabilisation des données :
+- Harmonisation des structures et des colonnes.
+- Traitement des doublons et des valeurs manquantes.
+- Identification des écoles de commerce post-bac.
+- Constitution d'un panel constant de 115 établissements sur les trois années.
+
+### Étape 4 – Agrégation
+
+Construction des trois indicateurs clés de performance (KPI) :
+
+**KPI 1 – Évolution globale des candidatures**
+
+Mesure de l'évolution annuelle du volume total de candidatures sur le panel.
+
+**KPI 2 – Évolution des candidatures par établissement**
+
+Analyse de l'évolution des volumes de candidatures pour chacun des 115 établissements, d'une année à l'autre.
+
+**KPI 3 – Concentration des candidatures sur les 20 % d'établissements les plus demandés**
+
+Mesure de la part du volume total de candidatures captée par les 20 % d'établissements ayant reçu le plus de candidatures.
+
+### Étape 5 – Stockage
+
+Création d'une base de données relationnelle MySQL locale.
+
+Chargement des données préparées et des trois tables de KPI :
+- `ec_formations`
+- `ec_panel_uai`
+- `cartographie_formations`
+- `kpi1_global`
+- `kpi2_etablissements`
+- `kpi3_concentration`
+
+Les données sont accessibles pour interrogation à l'aide de requêtes SQL, notamment depuis MySQL Workbench.
+
+### Étape 6 – API
+
+Développement d'une API avec Python et FastAPI afin de mettre à disposition les données et les indicateurs calculés.
+
+L'API propose notamment :
+- La consultation des établissements du panel.
+- L'accès aux candidatures par établissement et par année.
+- La consultation des trois KPI.
+- Des filtres permettant de sélectionner une année ou un établissement.
+- Une documentation interactive accessible avec Swagger.
+
+L'accès aux routes est protégé par une clé API.
+
+### Étape 7 – Exploitation
+
+Réalisation d'un tableau de bord Power BI présentant les trois indicateurs.
+
+Le tableau de bord permet de visualiser :
+- L'évolution globale des candidatures entre 2023 et 2025.
+- Le classement des 20 établissements les plus demandés en 2025.
+- La concentration des candidatures sur les 20 % d'établissements les plus demandés.
+
+Les résultats permettent de comparer les évolutions globales et individuelles et d'étudier la concentration de la demande.
+
+## 5. Principaux résultats
+
+### KPI 1 – Évolution globale
+
+| Année | Volume de candidatures | Évolution annuelle |
+|---|---:|---:|
+| 2023 | 333 704 | — |
+| 2024 | 381 830 | +14,42 % |
+| 2025 | 376 538 | -1,39 % |
+
+Le volume global progresse nettement en 2024, puis recule légèrement en 2025.
+
+### KPI 2 – Évolution par établissement
+
+L'analyse porte sur les 115 établissements du panel constant, soit 345 observations (115 établissements sur trois années).
+
+Elle permet d'identifier les établissements dont le volume de candidatures augmente ou diminue et de comparer leurs trajectoires.
+
+### KPI 3 – Concentration des candidatures
+
+| Année | Nombre d'établissements dans le Top 20 % | Part des candidatures |
+|---|---:|---:|
+| 2023 | 23 | 69,26 % |
+| 2024 | 23 | 66,61 % |
+| 2025 | 23 | 67,46 % |
+
+Les 23 établissements les plus demandés concentrent environ les deux tiers des candidatures sur chacune des trois années.
+
+La concentration diminue entre 2023 et 2024, puis remonte légèrement en 2025.
+
+## 6. Technologies et compétences mobilisées
+
+| Technologie | Utilisation |
+|---|---|
+| Python | Collecte automatique, préparation, nettoyage et agrégation des données. |
+| Pandas | Manipulation et traitement des jeux de données. |
+| SQL | Interrogation et analyse des données. |
+| MySQL / MySQL Workbench | Stockage relationnel et vérification des données. |
+| FastAPI | Développement et exposition des données via une API. |
+| Swagger | Documentation et tests des routes de l'API. |
+| Power BI | Visualisation des indicateurs et réalisation du tableau de bord. |
+| Jupyter Notebook | Développement, exécution et documentation des différentes étapes. |
+
+## 7. État d'avancement
+
+Les sept étapes de la démarche DataSuits ont été réalisées :
+
+- [x] Sources identifiées.
+- [x] Collecte automatisée des données.
+- [x] Nettoyage et constitution du panel.
+- [x] Agrégation et calcul des trois KPI.
+- [x] Stockage dans une base MySQL.
+- [x] Développement et tests de l'API.
+- [x] Exploitation des résultats dans Power BI.
 
 ---
-[Ton prénom et ton nom] · Formation Data Analyst & IA · DataSuits
+
+**Formation Data Analyst & IA – DataSuits**
